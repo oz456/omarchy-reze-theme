@@ -2,13 +2,13 @@
 
 > *"Are you sure you want to pull the pin?"*
 
-A deadly, refined dark theme for [Omarchy Linux](https://omarchy.org/) inspired by Reze (The Bomb Devil) from *Chainsaw Man*. Built with **DHH-style conviction**: uncompromising pitch-black OLED depth (`#0A0A0C`), explosive crimson highlights (`#E63946`), and vivid twilight hues designed to make your setup look breathtaking.
+A deadly, refined dark theme for [Omarchy Linux](https://omarchy.org/) inspired by Reze (The Bomb Devil) from *Chainsaw Man*. Uncompromising pitch-black OLED depth (`#0A0A0C`), explosive crimson highlights (`#E63946`), and vivid twilight hues designed to make your setup look breathtaking.
 
 ![Preview](preview.png)
 
 ---
 
-## 🎨 The Aesthetic
+## The Aesthetic
 
 - **Pitch-Black Canvas (`#0A0A0C`)**: Pure OLED darkness that lets windows and text stand out with razor-sharp contrast.
 - **Detonation Crimson (`#E63946`)**: The primary accent — vibrant, commanding, and focused.
@@ -17,7 +17,7 @@ A deadly, refined dark theme for [Omarchy Linux](https://omarchy.org/) inspired 
 
 ---
 
-## 📦 What's Included
+## What's Included(FS)
 
 ```text
 reze/
@@ -38,7 +38,7 @@ reze/
 
 ---
 
-## 🚀 Installation
+## Installation
 
 Install directly with the Omarchy CLI:
 
@@ -49,6 +49,6 @@ omarchy theme set reze
 
 ---
 
-## 📜 License
+## License
 
 MIT © [oz456](https://github.com/oz456)
