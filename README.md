@@ -1,53 +1,40 @@
-# 💣 Omarchy Reze Theme
+# Omarchy Reze Theme
 
-> *"Are you sure you want to pull the pin?"*
-
-A deadly, refined dark theme for [Omarchy Linux](https://omarchy.org/) inspired by Reze (The Bomb Devil) from *Chainsaw Man*. Uncompromising pitch-black OLED depth (`#0A0A0C`), explosive crimson highlights (`#E63946`), and vivid twilight hues designed to make your setup look breathtaking.
+A colourless, cool-graphite theme for [Omarchy](https://omarchy.org/), in the spirit of Solitude. The only warmth is a dusty red, kept for errors and diffs.
 
 ![Preview](preview.png)
 
----
+## Palette
 
-## The Aesthetic
+| Role | Colour |
+| --- | --- |
+| Background | `#0e0f11` |
+| Foreground | `#d6d7da` |
+| Accent / active border | `#b8bbc2` |
+| Selection | `#26282d` |
+| Muted | `#5a5d64` |
+| Red (errors) | `#a65c5c` |
 
-- **Pitch-Black Canvas (`#0A0A0C`)**: Pure OLED darkness that lets windows and text stand out with razor-sharp contrast.
-- **Detonation Crimson (`#E63946`)**: The primary accent — vibrant, commanding, and focused.
-- **Twilight Violet (`#9D4EDD`)**: Paired with crimson in a dynamic 45° spinning Hyprland border gradient.
-- **Pure White Clarity (`#F5F5F7`)**: Pristine foreground typography tuned for extended code reading.
+Everything else (terminal, btop, Neovim, borders) is generated from `colors.toml`.
 
----
+## Wallpapers
 
-## What's Included(FS)
+Three wallpapers in `backgrounds/`, stored as WebP (about 1.2 MB in total): two fan-art illustrations and `reze_fan_edit.webp`, a stylised, toned-down edit of the preview shot with the eyes glowing red; It is also the preview image.
 
-```text
-reze/
-├── backgrounds/         # Curated Ultra-HD wallpapers
-│   ├── reze_wallhaven_6.png (Main 4K artwork)
-│   ├── reze_wallhaven_7.png
-│   ├── reze_wallhaven_8.png
-│   ├── reze_wallhaven_9.png
-│   ├── reze_wallhaven_10.png
-│   ├── reze_wallhaven_3.png
-│   ├── reze_wallhaven_4.png
-│   ├── reze_wallhaven_5.png
-│   └── reze_wallhaven_1.jpg
-├── colors.toml          # Master color configuration
-├── hyprland.lua         # Hyprland active border & decoration rules
-└── preview.png          # 2560x1440 HiDPI desktop showcase
-```
-
----
-
-## Installation
-
-Install directly with the Omarchy CLI:
+## Install
 
 ```bash
 omarchy theme install https://github.com/oz456/omarchy-reze-theme
 omarchy theme set reze
 ```
 
----
+## Files
+
+```text
+colors.toml    # the whole palette
+backgrounds/   # reze_wallhaven_3.webp, reze_wallhaven_4.webp, reze_fan_edit.webp
+preview.png
+```
 
 ## License
 
