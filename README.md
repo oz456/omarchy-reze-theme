@@ -19,7 +19,7 @@ Everything else (terminal, btop, Neovim, borders) is generated from `colors.toml
 
 ## Wallpapers
 
-Three wallpapers in `backgrounds/`, stored as WebP (about 1.2 MB in total): two fan-art illustrations and `reze_fan_edit.webp`, a stylised, toned-down edit of the preview shot with the eyes glowing red; It is also the preview image.
+Two fan-art illustrations in `backgrounds/`, stored as WebP. `preview.png` is one of them, unedited.
 
 ## Install
 
@@ -32,7 +32,7 @@ omarchy theme set reze
 
 ```text
 colors.toml    # the whole palette
-backgrounds/   # reze_wallhaven_3.webp, reze_wallhaven_4.webp, reze_fan_edit.webp
+backgrounds/   # reze_wallhaven_3.webp, reze_wallhaven_4.webp
 preview.png
 ```
 
