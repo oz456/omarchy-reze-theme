@@ -19,7 +19,7 @@ Everything else (terminal, btop, Neovim, borders) is generated from `colors.toml
 
 ## Wallpapers
 
-Two fan-art illustrations in `backgrounds/`, stored as WebP. `preview.png` is one of them, unedited.
+Two fan-art illustrations in `backgrounds/`, stored as WebP. `preview.png` shows the theme running over one of them.
 
 ## Install
 
